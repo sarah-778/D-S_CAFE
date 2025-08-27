@@ -1,0 +1,171 @@
+/* ====== Home.css ====== */
+
+/* General Container */
+.home-container {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+  position: relative;
+  height: 80vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent background for readability */
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero-buttons .btn-menu,
+.hero-buttons .btn-order {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 0 10px;
+  background-color: #ff6b6b;
+  color: white;
+  font-weight: bold;
+  text-decoration: none; /* for Link */
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.hero-buttons .btn-menu:hover,
+.hero-buttons .btn-order:hover {
+  background-color: #ff4757;
+}
+
+/* ===== Featured Dishes ===== */
+.featured-dishes {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.featured-dishes h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #ff6b6b;
+}
+
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.dish-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.dish-card:hover {
+  transform: translateY(-5px);
+}
+
+.dish-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.dish-card h3 {
+  margin: 15px 0 10px;
+  color: #ff6b6b;
+}
+
+.dish-card p {
+  padding: 0 15px 20px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* ===== About Us Section ===== */
+.aboutus-section {
+  padding: 60px 20px;
+  background-color: #fff5f5;
+}
+
+.aboutus-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.chef-image {
+  width: 300px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.aboutus-text {
+  max-width: 600px;
+}
+
+.aboutus-text h2 {
+  font-size: 2.2rem;
+  color: #ff6b6b;
+  margin-bottom: 20px;
+}
+
+.aboutus-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .chef-image {
+    width: 80%;
+  }
+
+  .aboutus-text {
+    max-width: 100%;
+    text-align: center;
+  }
+}
