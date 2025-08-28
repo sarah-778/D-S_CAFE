@@ -1,11 +1,9 @@
-
-
 .aboutus-main {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
   gap: 30px;
   margin-bottom: 50px;
+  align-items: stretch; /* make children stretch to the same height */
 }
 
 .aboutus-content {
@@ -29,32 +27,8 @@
   flex: 1 1 300px;
   display: flex;
   justify-content: center;
-  align-items: center;
-  margin-top: 20px;
-}
-
-.aboutus-image-side img {
-  max-width: 100%;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-} */
-
-.aboutus-main {
-  display: flex;
-  gap: 30px;
-  margin-bottom: 50px;
-  align-items: stretch; /* make children stretch to the same height */
-}
-
-.aboutus-content {
-  flex: 2 1 600px;
-}
-
-.aboutus-image-side {
-  flex: 1 1 300px;
-  display: flex;
-  justify-content: center;
   align-items: flex-start;
+  margin-top: 20px;
 }
 
 .aboutus-image-side img {
