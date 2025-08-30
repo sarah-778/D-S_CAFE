@@ -1,0 +1,145 @@
+.aboutus-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px;
+  align-items: stretch; /* make children stretch to the same height */
+}
+
+.aboutus-content {
+  flex: 2 1 600px;
+}
+
+.aboutus-content h1 {
+  font-size: 2.2rem;
+  color: #c0392b;
+  margin-bottom: 20px;
+}
+
+.aboutus-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.aboutus-image-side {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.aboutus-image-side img {
+  width: 100%;
+  height: 100%;       /* fill the container vertically */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Cards Section - horizontal scroll */
+.cards-wrapper {
+  position: relative;
+  margin-top: 20px;
+}
+
+.cards-container {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.cards-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cards-container::-webkit-scrollbar-thumb {
+  background-color: #c0392b;
+  border-radius: 4px;
+}
+
+.about-card {
+  flex: 0 0 250px; /* fixed width */
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.about-card h3 {
+  margin: 10px 0 5px 0;
+  color: #c0392b;
+}
+
+.about-card p {
+  padding: 0 10px;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Scroll Arrows */
+.scroll-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background-color: rgba(255,255,255,0.8);
+  border-radius: 50%;
+  padding: 5px 10px;
+  cursor: pointer;
+  z-index: 10;
+  color: #c0392b;
+  user-select: none;
+}
+
+.scroll-left {
+  left: -10px;
+}
+
+.scroll-right {
+  right: -10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .aboutus-main {
+    flex-direction: column;
+  }
+  .aboutus-image-side {
+    margin-top: 20px;
+  }
+  .about-card {
+    flex: 0 0 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .aboutus-content h1 {
+    font-size: 1.8rem;
+  }
+  .about-card h3 {
+    font-size: 1.1rem;
+  }
+  .about-card p {
+    font-size: 0.9rem;
+  }
+}

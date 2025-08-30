@@ -1,0 +1,105 @@
+/* Navbar.css */
+
+.navbar {
+  background-color: #4b2e05;
+  color: #f1e2b8;
+  font-family: 'Arial', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  position: relative; /* Ensure dropdown links appear above */
+}
+
+.navbar-brand img.logo-image {
+  height: 45px;
+  width: auto;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Desktop nav links */
+.navbar-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-shrink: 0;
+  z-index: 1001; /* Above navbar background */
+}
+
+/* Each nav link */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #f1e2b8;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #f6c90e;
+  background-color: rgba(246, 201, 14, 0.15);
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+}
+
+/* Hamburger button */
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #f1e2b8;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.navbar-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+  .navbar-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #4b2e05;
+    flex-direction: column;
+    padding: 1rem 0;
+    display: none;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 12px 20px;
+    border-radius: 0;
+    font-size: 1.1rem;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+}
